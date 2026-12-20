@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <table border="1" align="center" cellpadding="10" cellspacing="2">
+                <tr>
+                    <td><img src="logo.png" alt="Saylani Logo" width="120"></td>
+                    <td><a href="index.html"><b>Home</b></a></td>
+                    <td><a href="about.html"><b>About</b></a></td>
+                    <td><a href="gallery.html"><b>Gallery</b></a></td>
+                    <td><a href="media.html"><b>Media</b></a></td>
+                    <td><a href="contact.html"><b>Contact</b></a></td>
+                    <td><a href="login.html"><b>Login</b></a></td>
+                    <td><a href="register.html"><b>Register</b></a></td>
+                </tr>
+            </table>
+        </nav>
+    </header>
+    <main style="text-align: center;">
+        <hr>
+        <h1>Register Page</h1>
+        <hr>
+        <h2>Please register to continue</h2>
+        <p>All the field are required</p>
+        <hr>
+        <form action="#" method="post" style="display: inline-block; text-align: left;">
+            <fieldset style="width:260px;">
+                <legend>Register</legend>
+
+                <label for="full name">Full Name:</label><br>
+                <input type="text" id="full name" name="full name" placeholder="Full Name" required size="28"><br><br>
+
+                <lable for="email">Email:</lable><br>
+                <input type="text" id="email" name="email" placeholder="Email" required size="28"><br><br>
+
+                <label for="pasword">Pasword:</label><br>
+                <input type="text" id="password" name="password" placeholder="Pasword" required size="28"><br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="Gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="Gender" value="female" required>
+                <lable for="female">female</lable>
+                 <label>Hobbies:</label><br>
+                <input type="checkbox" id="music" name="hobbies" value="music" checked>
+                <label for="music">Music:</label>
+                <input type="checkbox" id="art" name="hobbies" value="art" checked>
+                <label for="art">Art</label>
+                <input type="checkbox" id="painting" name="hobbies" value="painting">
+                <label for="painting">Painting</label><br><br>
+
+                <label for="country">Country:</label><br>
+                <select id="country" name="country">
+                    <option value="pakistan" selected>Pakistan</option>
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                </select><br><br>
+
+                <label for="dob">DOB:</label><br>
+                <input type="date" id="dob" name="dob" required><br><br>
+
+                <label for="photo">Upload your photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+                <input type="submit" value="Register"><br><br>
+
+                <a href="login.html">Already a user?</a>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>
